@@ -19,9 +19,7 @@ export default function HierKonntIhrUnsTreffen() {
               frontContent={
                 <>
                   <h2>Hier könnt ihr uns treffen:</h2>
-                  <ul>
-                    <li>28.11 - 29.11 ComicCon in Stuttgart</li>
-                  </ul>
+                  <ul></ul>
                 </>
               }
               backContent={
@@ -41,6 +39,7 @@ export default function HierKonntIhrUnsTreffen() {
                     <li>Manganacht in Memmingen</li>
                     <li>KouYouCon in Heilbron</li>
                     <li>Frankenmexx in Nürnberg</li>
+                    <li>ComicCon in Stuttgart</li>
                   </ul>
                 </>
               }
