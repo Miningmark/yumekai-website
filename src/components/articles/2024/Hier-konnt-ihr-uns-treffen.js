@@ -19,7 +19,9 @@ export default function HierKonntIhrUnsTreffen() {
               frontContent={
                 <>
                   <h2>Hier könnt ihr uns treffen:</h2>
-                  <ul></ul>
+                  <ul>
+                    <li>hier findet ihr bald wieder Cons auf denen wir sind</li>
+                  </ul>
                 </>
               }
               backContent={
