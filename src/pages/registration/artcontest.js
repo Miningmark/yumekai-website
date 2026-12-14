@@ -600,7 +600,7 @@ export default function ArtContest() {
               title="dataStorage"
               content={
                 <p>
-                  Ich bin damit einverstanden, dass meine Daten durch die Dreamfly-Events UG
+                  Ich bin damit einverstanden, dass meine Daten durch den YumeKai e.V.
                   elektronisch gespeichert werden und zum Zweck der Durchführung der Veranstaltung
                   an die zuständigen Bereiche weitergeleitet werden dürfen.
                   <RequiredNote>*</RequiredNote>
@@ -626,7 +626,7 @@ export default function ArtContest() {
               content={
                 <p>
                   Hiermit bestätige ich, dass die Bildrechte des hochgeladenen Bildes bei mir
-                  liegen. Ich bin damit einverstanden und genehmige der Dreamfly-Events UG das hier
+                  liegen. Ich bin damit einverstanden und genehmige dem YumeKai e.V. das hier
                   eingereichte Bildmaterial zu ihren Zwecken sowohl digital als auch in gedruckter
                   Form (z.B. Werbung, Social Media, Programmheft, Webseite, etc.) nutzen zu dürfen.
                   Alternativ - sofern kein Bildmaterial hochgeladen worden ist - dass kein

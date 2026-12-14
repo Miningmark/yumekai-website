@@ -116,7 +116,7 @@ export default function PageFooter() {
           </ul>
         </FooterContainer>
         <FooterContainer>
-          <h3>Dreamfly-Events</h3>
+          <h3>YumeKai e.V.</h3>
           <ul>
             <li>
               <FooterLink href={"/ueber-uns"}>Über uns</FooterLink>
@@ -145,7 +145,7 @@ export default function PageFooter() {
         </FooterContainer>
       </FooterContainerWrapper>
       <FooterLine>
-        <p>© 2026 Dreamfly-Events UG</p>
+        <p>© 2026 YumeKai e.V.</p>
         <FooterLink href={"/datenschutz"}>Datenschutz</FooterLink>
         <FooterLink href={"/impressum"}>Impressum</FooterLink>
       </FooterLine>

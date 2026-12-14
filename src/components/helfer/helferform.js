@@ -1196,7 +1196,7 @@ export default function HelferForm() {
             title="dataStoragePolicy"
             content={
               <p>
-                Ich bin damit einverstanden, dass meine Daten durch die Dreamfly-Events UG
+                Ich bin damit einverstanden, dass meine Daten durch den YumeKai e.V.
                 elektronisch gespeichert werden und zum Zweck der Durchführung der Veranstaltung an
                 die zuständigen Bereiche weitergeleitet werden dürfen.{" "}
                 <RequiredNote>*</RequiredNote>

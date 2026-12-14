@@ -5,22 +5,21 @@ export default function Impressum() {
     <>
       <SEO
         title="Impressum"
-        description="Impressum der Dreamfly-Events UG, Veranstalter der YumeKai."
+        description="Impressum des YumeKai e.V., Veranstalter der YumeKai."
         path="/impressum"
       />
       <h1>Impressum</h1>
-      <p>Dreamfly-Events UG (Haftungsbeschränkt)</p>
-      <p>Sitz in: Trunkelsberg</p>
-      <p>Registergericht: Amtsgericht Memmingen</p>
-      <p>Registernummer: HRB 20785</p>
-      <p>USt-id: DE366635441</p>
-      <p>Talbergstraße 7a</p>
-      <p>87779 Trunkelsberg</p>
-      <p>info@dreamfly-events.de</p>
-      <b>Vertreten durch:</b>
-      <p>Alexander Hafner, Markus Sibbe, Yannick Schesser</p>
+      <p>YumeKai e.V.</p>
+      <p>Sitz in: [TODO Sitz]</p>
+      <p>Registergericht: [TODO Amtsgericht]</p>
+      <p>Registernummer: [TODO VR-Nummer]</p>
+      <p>[TODO Straße und Hausnummer]</p>
+      <p>[TODO PLZ Ort]</p>
+      <p>info@yumekai.de</p>
+      <b>Vertreten durch den Vorstand:</b>
+      <p>[TODO Vorstandsmitglieder]</p>
       <b>Verantwortlich für den Inhalt (gem. § 55 Abs. 2 RStV)</b>
-      <p>Markus Sibbe, Talbergstraße 7a. 87779 Trunkelsberg</p>
+      <p>Markus Sibbe, [TODO Anschrift]</p>
       <br />
       <h2>Disclaimer - rechtliche Hinweise</h2>
       <p>

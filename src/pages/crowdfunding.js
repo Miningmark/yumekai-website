@@ -52,9 +52,8 @@ export default function Shop() {
         wir auf unser vielfältiges Bühnenprogramm und unsere interaktiven Workshops - in diesem Jahr
         bereichert durch ganz besondere Highlights: japanische Ehrengäste (MION und Mayumi Nagashi).
         <br />
-        Veranstaltet wird die YumeKai von der DreamFly-Events UG. Auch wenn wir offiziell als
-        Unternehmen geführt werden, arbeiten alle Teammitglieder, vom Helfer bis zur
-        Geschäftsführung ehrenamtlich und ohne finanzielle Vergütung. Was uns besonders macht: Wir
+        Veranstaltet wird die YumeKai vom YumeKai e.V. Alle Teammitglieder, vom Helfer bis zum
+        Vorstand, arbeiten ehrenamtlich und ohne finanzielle Vergütung. Was uns besonders macht: Wir
         sind keine Massenveranstaltung. Bei uns steht die Nähe zur Community im Mittelpunkt. <br />
         Wir sind Fans - genau wie unsere Besucher.
       </p>

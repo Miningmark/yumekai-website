@@ -38,7 +38,7 @@ export default function Datenschutz() {
       <p>Benennung der verantwortlichen Stelle</p>
       <p>Die verantwortliche Stelle für die Datenverarbeitung auf dieser Website ist:</p>
       <p>
-        Dreamfly-Events UG (Haftungsbeschränkt)
+        YumeKai e.V.
         <br />
         Markus Sibbe
         <br />

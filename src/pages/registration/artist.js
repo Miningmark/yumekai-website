@@ -1104,7 +1104,7 @@ useEffect(() => {
               title="dataStorage"
               content={
                 <p>
-                  Ich willige ein, dass meine Daten von der Firma Dreamfly-Events UG elektronisch
+                  Ich willige ein, dass meine Daten vom YumeKai e.V. elektronisch
                   gespeichert und zum Zweck der Veranstaltungsdurchführung an die zuständigen
                   Bereiche weitergegeben werden.
                   <RequiredNote>*</RequiredNote>
@@ -1153,7 +1153,7 @@ useEffect(() => {
               content={
                 <p>
                   Ich versichere, dass ich der alleinige Rechteinhaber des eingereichten
-                  Bildmaterials bin. Ich übertrage der Firma Dreamfly-Events UG das nicht-exklusive
+                  Bildmaterials bin. Ich übertrage dem YumeKai e.V. das nicht-exklusive
                   Nutzungsrecht für sämtliche gegenwärtigen und zukünftigen Zwecke, einschließlich,
                   aber nicht beschränkt auf, Online-Marketing, Social Media, Werbematerialien und
                   Printpublikationen.<RequiredNote>*</RequiredNote>

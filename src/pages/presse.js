@@ -636,7 +636,7 @@ export default function Presse() {
               title="dataStorage"
               content={
                 <p>
-                  Ich willige ein, dass meine Daten von der Firma Dreamfly-Events UG elektronisch
+                  Ich willige ein, dass meine Daten vom YumeKai e.V. elektronisch
                   gespeichert und zum Zweck der Veranstaltungsdurchführung an die zuständigen
                   Bereiche weitergegeben werden.
                   <RequiredNote>*</RequiredNote>
